@@ -163,7 +163,7 @@ curl -X POST https://YOUR-APP.vercel.app/api/estimate \
 
 ---
 
-## 7. Test Login for evaluators
+## 8. Test Login for evaluators
 
 - **Name:** Evaluator
 - **Email:** evaluator@cloudwise.demo
@@ -171,7 +171,7 @@ curl -X POST https://YOUR-APP.vercel.app/api/estimate \
 
 ---
 
-## 8. Declaration
+## 9. Declaration
 
 I confirm that this submission is my own individual work completed within the hackathon window, deployed strictly on free-tier plans with no payment card added, and that I can explain every file and make a live change during the viva.
 
