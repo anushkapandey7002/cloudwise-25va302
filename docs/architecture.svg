@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" width="1120" height="680" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0b6e75"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1120" height="680" fill="#f6f8fa"/>
+
+  <!-- Top Header Bar -->
+  <rect x="0" y="0" width="1120" height="78" fill="#0b6e75"/>
+  <text x="42" y="37" fill="#ffffff" font-size="24" font-weight="800">CloudWise — Technical Cloud Architecture</text>
+  <text x="42" y="60" fill="#cdeae8" font-size="13" font-weight="500">Cloud Hackathon 2026 (25VA302)  ·  Problem 2  ·  Anushka Pandey (2500320100264)  ·  CSE 1</text>
+  <rect x="880" y="21" width="198" height="36" rx="18" fill="#064e53"/>
+  <text x="979" y="44" fill="#e6f4f3" font-size="12" font-weight="700" text-anchor="middle">ZERO COST · NO CARD</text>
+
+  <!-- Zone 1: User / Browser -->
+  <rect x="38" y="128" width="215" height="320" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="38" y="128" width="215" height="40" rx="16" fill="#e2e8f0"/>
+  <rect x="38" y="152" width="215" height="16" fill="#e2e8f0"/>
+  <text x="145" y="153" fill="#0f172a" font-size="12" font-weight="800" text-anchor="middle">CLIENT LAYER (HTTPS)</text>
+
+  <rect x="58" y="188" width="175" height="74" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="145" y="214" fill="#0f172a" font-size="13.5" font-weight="700" text-anchor="middle">Web Browser</text>
+  <text x="145" y="233" fill="#475569" font-size="11" text-anchor="middle">Students &amp; Evaluators</text>
+  <text x="145" y="249" fill="#0b6e75" font-size="10.5" font-weight="600" text-anchor="middle">Client-side PDF (jsPDF)</text>
+
+  <rect x="58" y="280" width="175" height="68" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="145" y="305" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle">API / Curl Client</text>
+  <text x="145" y="324" fill="#475569" font-size="11" text-anchor="middle">POST /api/estimate</text>
+  <text x="145" y="339" fill="#475569" font-size="11" text-anchor="middle">GET /health check</text>
+
+  <rect x="58" y="366" width="175" height="60" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="145" y="391" fill="#1e40af" font-size="11.5" font-weight="700" text-anchor="middle">Signed HttpOnly Cookie</text>
+  <text x="145" y="409" fill="#475569" font-size="10.5" text-anchor="middle">HMAC-SHA256 stateless auth</text>
+
+  <!-- Zone 2: Vercel Hobby Platform -->
+  <rect x="308" y="106" width="465" height="404" rx="18" fill="#ffffff" stroke="#0b6e75" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="308" y="106" width="465" height="44" rx="16" fill="#e6f4f3"/>
+  <rect x="308" y="132" width="465" height="18" fill="#e6f4f3"/>
+  <text x="330" y="133" fill="#064e53" font-size="13" font-weight="800">VERCEL HOBBY (Free Tier)</text>
+  <rect x="642" y="117" width="114" height="22" rx="11" fill="#0b6e75"/>
+  <text x="699" y="132" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle">PaaS / Serverless</text>
+
+  <!-- Frontend Sub-box -->
+  <rect x="330" y="168" width="421" height="114" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="348" y="191" fill="#0f172a" font-size="13" font-weight="800">Frontend — Next.js 14 App Router (Edge CDN)</text>
+  <text x="348" y="209" fill="#475569" font-size="11">React 18 · Vanilla CSS Design System · Recharts Interactive Charts</text>
+  <rect x="348" y="222" width="76" height="40" rx="7" fill="#e6f4f3" stroke="#99d1cd"/>
+  <text x="386" y="240" fill="#064e53" font-size="10.5" font-weight="700" text-anchor="middle">/</text>
+  <text x="386" y="253" fill="#475569" font-size="9.5" text-anchor="middle">Advisor</text>
+
+  <rect x="434" y="222" width="90" height="40" rx="7" fill="#e6f4f3" stroke="#99d1cd"/>
+  <text x="479" y="240" fill="#064e53" font-size="10.5" font-weight="700" text-anchor="middle">/scenarios</text>
+  <text x="479" y="253" fill="#475569" font-size="9.5" text-anchor="middle">Saved List</text>
+
+  <rect x="534" y="222" width="102" height="40" rx="7" fill="#e6f4f3" stroke="#99d1cd"/>
+  <text x="585" y="240" fill="#064e53" font-size="10.5" font-weight="700" text-anchor="middle">/scenario/[id]</text>
+  <text x="585" y="253" fill="#475569" font-size="9.5" text-anchor="middle">Shareable</text>
+
+  <rect x="646" y="222" width="88" height="40" rx="7" fill="#e6f4f3" stroke="#99d1cd"/>
+  <text x="690" y="240" fill="#064e53" font-size="10.5" font-weight="700" text-anchor="middle">/compare</text>
+  <text x="690" y="253" fill="#475569" font-size="9.5" text-anchor="middle">Side-by-Side</text>
+
+  <!-- Backend Serverless Functions Sub-box -->
+  <rect x="330" y="298" width="421" height="122" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="348" y="321" fill="#0f172a" font-size="13" font-weight="800">Backend — Next.js Route Handlers (Stateless Functions)</text>
+  <text x="348" y="339" fill="#475569" font-size="11">Auto-scales horizontally · Zero in-memory session or local disk state</text>
+
+  <rect x="348" y="352" width="118" height="52" rx="8" fill="#ffffff" stroke="#7dd3fc"/>
+  <text x="407" y="373" fill="#0369a1" font-size="10.5" font-weight="700" text-anchor="middle">GET /health</text>
+  <text x="407" y="388" fill="#475569" font-size="9.5" text-anchor="middle">roll_no, problem</text>
+  <text x="407" y="399" fill="#475569" font-size="9.5" text-anchor="middle">&amp; git commit SHA</text>
+
+  <rect x="478" y="352" width="128" height="52" rx="8" fill="#ffffff" stroke="#7dd3fc"/>
+  <text x="542" y="373" fill="#0369a1" font-size="10.5" font-weight="700" text-anchor="middle">POST /api/estimate</text>
+  <text x="542" y="388" fill="#475569" font-size="9.5" text-anchor="middle">Rules + Cost +</text>
+  <text x="542" y="399" fill="#475569" font-size="9.5" text-anchor="middle">Elasticity + Mix</text>
+
+  <rect x="618" y="352" width="116" height="52" rx="8" fill="#ffffff" stroke="#7dd3fc"/>
+  <text x="676" y="373" fill="#0369a1" font-size="10.5" font-weight="700" text-anchor="middle">/api/scenarios/*</text>
+  <text x="676" y="388" fill="#475569" font-size="9.5" text-anchor="middle">&amp; /api/auth/*</text>
+  <text x="676" y="399" fill="#475569" font-size="9.5" text-anchor="middle">CRUD + scrypt</text>
+
+  <!-- Config Bar -->
+  <rect x="330" y="436" width="421" height="54" rx="10" fill="#fef3c7" stroke="#fcd34d"/>
+  <text x="348" y="459" fill="#78350f" font-size="12" font-weight="700">Single Config &amp; Rules Core (src/lib/)</text>
+  <text x="348" y="477" fill="#92400e" font-size="10.5">config.ts (rate card + 70% util + 1h delay)  ·  calculator.ts  ·  rules.ts  ·  Env Vars only</text>
+
+  <!-- Zone 3: Neon Postgres -->
+  <rect x="830" y="128" width="250" height="202" rx="16" fill="#ffffff" stroke="#1e40af" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="830" y="128" width="250" height="42" rx="16" fill="#eff6ff"/>
+  <rect x="830" y="152" width="250" height="18" fill="#eff6ff"/>
+  <text x="850" y="154" fill="#1e3a8a" font-size="12.5" font-weight="800">NEON POSTGRES</text>
+  <rect x="996" y="138" width="70" height="22" rx="11" fill="#1e40af"/>
+  <text x="1031" y="153" fill="#ffffff" font-size="10" font-weight="700" text-anchor="middle">DBaaS/PaaS</text>
+
+  <text x="850" y="191" fill="#475569" font-size="11">Free Tier (1 GB · serverless HTTP)</text>
+  <rect x="850" y="205" width="210" height="46" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="864" y="225" fill="#0f172a" font-size="12" font-weight="700">Table: scenarios</text>
+  <text x="864" y="241" fill="#64748b" font-size="10">id, name, workload_json, estimate_json</text>
+
+  <rect x="850" y="261" width="210" height="46" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="864" y="281" fill="#0f172a" font-size="12" font-weight="700">Table: users</text>
+  <text x="864" y="297" fill="#64748b" font-size="10">id, email, name, scrypt password_hash</text>
+
+  <!-- Zone 4: GitHub CI/CD -->
+  <rect x="830" y="362" width="250" height="148" rx="16" fill="#ffffff" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="830" y="362" width="250" height="40" rx="16" fill="#e2e8f0"/>
+  <rect x="830" y="384" width="250" height="18" fill="#e2e8f0"/>
+  <text x="850" y="387" fill="#0f172a" font-size="12.5" font-weight="800">GITHUB (Public Repo)</text>
+  <rect x="1012" y="371" width="54" height="22" rx="11" fill="#334155"/>
+  <text x="1039" y="386" fill="#ffffff" font-size="10" font-weight="700" text-anchor="middle">SaaS</text>
+
+  <text x="850" y="424" fill="#475569" font-size="11">Source control &amp; Vercel Git Integration</text>
+  <rect x="850" y="438" width="210" height="52" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="864" y="459" fill="#0f172a" font-size="11.5" font-weight="700">Auto Build &amp; Deploy</text>
+  <text x="864" y="476" fill="#64748b" font-size="10">Injects VERCEL_GIT_COMMIT_SHA</text>
+
+  <!-- Arrows -->
+  <line x1="253" y1="225" x2="328" y2="225" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="290" y="216" fill="#334155" font-size="10" font-weight="600" text-anchor="middle">HTTPS</text>
+
+  <line x1="253" y1="322" x2="328" y2="355" stroke="#0b6e75" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="285" y="352" fill="#0b6e75" font-size="10" font-weight="600" text-anchor="middle">JSON</text>
+
+  <line x1="540" y1="282" x2="540" y2="296" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <line x1="751" y1="365" x2="828" y2="245" stroke="#1e40af" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="763" y="275" width="76" height="30" rx="6" fill="#f6f8fa" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="801" y="288" fill="#1e40af" font-size="9.5" font-weight="700" text-anchor="middle">SQL / HTTPS</text>
+  <text x="801" y="300" fill="#475569" font-size="8.5" text-anchor="middle">stateless HTTP</text>
+
+  <line x1="830" y1="436" x2="775" y2="436" stroke="#334155" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrow)"/>
+  <text x="802" y="427" fill="#334155" font-size="9.5" font-weight="600" text-anchor="middle">CI/CD</text>
+
+  <!-- Bottom Legend / Concepts Strip -->
+  <rect x="38" y="542" width="1042" height="100" rx="14" fill="#ffffff" stroke="#dde3ea" stroke-width="1.5"/>
+  <text x="60" y="570" fill="#0f172a" font-size="12.5" font-weight="800">LAYER &amp; SERVICE MODEL SUMMARY</text>
+
+  <rect x="60" y="584" width="232" height="42" rx="8" fill="#e6f4f3"/>
+  <text x="74" y="602" fill="#064e53" font-size="11" font-weight="700">Frontend · Vercel Edge (PaaS)</text>
+  <text x="74" y="617" fill="#475569" font-size="10">Static assets &amp; SSR, zero server ops</text>
+
+  <rect x="310" y="584" width="238" height="42" rx="8" fill="#f0f9ff"/>
+  <text x="324" y="602" fill="#0369a1" font-size="11" font-weight="700">Backend · Serverless APIs (PaaS)</text>
+  <text x="324" y="617" fill="#475569" font-size="10">Scale-to-zero, stateless per request</text>
+
+  <rect x="566" y="584" width="238" height="42" rx="8" fill="#eff6ff"/>
+  <text x="580" y="602" fill="#1e3a8a" font-size="11" font-weight="700">Database · Neon Postgres (DBaaS)</text>
+  <text x="580" y="617" fill="#475569" font-size="10">HTTP driver, 1 GB free, no expiry</text>
+
+  <rect x="822" y="584" width="238" height="42" rx="8" fill="#f1f5f9"/>
+  <text x="836" y="602" fill="#0f172a" font-size="11" font-weight="700">Object Storage · Not Needed</text>
+  <text x="836" y="617" fill="#475569" font-size="10">GitHub (SaaS) hosts repo &amp; CI/CD</text>
+</svg>
