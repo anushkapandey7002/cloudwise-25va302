@@ -1,0 +1,30 @@
+{
+  "name": "cloudwise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CloudWise — Service-model, deployment-model, and ABES Cloud cost advisor (Cloud Hackathon 2026, Problem 2)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:init": "node scripts/init-db.mjs",
+    "db:seed": "node scripts/seed.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "0.10.4",
+    "jspdf": "2.5.2",
+    "jspdf-autotable": "3.8.4",
+    "lucide-react": "0.468.0",
+    "next": "^14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "2.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.17.10",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.7.2"
+  }
+}
