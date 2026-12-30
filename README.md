@@ -155,10 +155,10 @@ curl -X POST https://YOUR-APP.vercel.app/api/estimate \
 
 ## 7. Important Links
 
-- **Live Frontend:** `REPLACE_WITH_VERCEL_URL`
-- **Backend `/health`:** `REPLACE_WITH_VERCEL_URL/health`
+- **Live Frontend:** https://cloudwise-25va302.vercel.app
+- **Backend `/health`:** https://cloudwise-25va302.vercel.app/health
 - **GitHub Repository:** https://github.com/anushkapandey7002/cloudwise-25va302
-- **Demo Video (2–3 min):** `REPLACE_WITH_DEMO_VIDEO_URL`
+- **Demo Video (2–3 min):** `ADD_YOUR_UNLISTED_YOUTUBE_OR_DRIVE_LINK_HERE`
 - **Architecture Diagram:** [`docs/architecture.png`](./docs/architecture.png)
 
 ---
